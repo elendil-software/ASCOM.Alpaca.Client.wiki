@@ -31,3 +31,7 @@ var configuration = new DeviceConfiguration
             
 ITelescope telescope = new Telescope(configuration);
 ```
+and use it
+```
+await telescope.SlewToCoordinatesAsync(9.9517788, 68.98033);
+```
