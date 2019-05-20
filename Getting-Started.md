@@ -27,15 +27,3 @@ ITelescope telescope = new Telescope(configuration);
 
 await telescope.SlewToCoordinatesAsync(9.9517788, 68.98033);
 ```
-
-## Device configuration
-
-```csharp
-var configuration = new DeviceConfiguration
-{
-    Protocol = "http://",
-    Host = "127.0.0.1",
-    Port = 11111,
-    ApiVersion = "v1",
-    DeviceNumber = 0
-};
